@@ -1,0 +1,354 @@
+<div class="main-container">
+
+  <!-- بخش بالایی -->
+  <div class="top-section">
+    <div class="left-box">
+      <img src="/images/610ifzki8.png" alt="lego1">
+      <button><img src="/images/Frame 39290.png" alt="lego2"></button>
+      <button><img src="/images/Frame 39289.png" alt="lego3"></button>
+    </div>
+
+    <div class="right-box">
+      <img src="/images/image 18.png" alt="lego2">
+      <button class="btn-with-icon">
+        <img src="/images/icon.png" alt="icon" class="icon"> Book a FREE Trial
+      </button>
+    </div>
+  </div>
+
+  <!-- آیکون زیر -->
+  <img src="/images/Group.png" alt="icon2" class="icon2">
+
+  <!-- بخش معرفی -->
+  <div class="intro-section">
+    <div class="text-content">
+      <p class="title">Making Kids Fall in Love with Math!</p>
+      <p class="subtitle">Book your FREE class with age group</p>
+
+      <div class="age-groups">
+        <div class="item">age 3</div>
+        <div class="item">age 4</div>
+        <div class="item">age 5</div>
+        <div class="item">age 6</div>
+        <div class="item">age 7</div>
+        <div class="item">age 8</div>
+      </div>
+
+      <button class="book-btn">Book a free live class</button>
+
+      <div class="info-text">
+        <p>₹0 for first class 100% Off</p>
+        <p>Booked a demo already? Join now</p>
+      </div>
+    </div>
+
+    <div class="image-content">
+      <img src="/images/super-kid.png" alt="icon3">
+    </div>
+  </div>
+
+  <!-- توضیحات پایینی -->
+  <p class="text3">Adaptive learning path + best teachers = Math mastery</p>
+  <p class="text4">The guaranteed formula to be a Math wizard</p>
+
+  <div class="square">
+    <div class="square1">age 6</div>
+    <div class="square2">age 7</div>
+    <div class="square3">age 8</div>
+  </div>
+
+</div>
+
+
+
+
+
+<div class="container">
+      <div class="container1">
+         <img src="/images/610ifzki8.png" alt="lego1">
+         <button><img src="/images/Frame 39290.png" alt="lego2"></button>
+         <button><img src="/images/Frame 39289.png" alt="lego3">
+         </button>
+      </div>
+
+      <div class="container2">
+         <img src="/images/image 18.png" alt="lego2">
+         <button class="btn-with-icon">
+            <img src="/images/icon.png" alt="icon" class="icon" />Book a FREE Trial
+
+         </button>
+      </div>
+   </div>
+
+
+
+   <img src="/images/Group.png" alt="icon2" class="icon2" />
+
+
+
+
+
+   <div class="container-1">
+
+
+      <div>
+
+         <p class="container3">Making Kids Fall in Love with Math!</p>
+         <p id="text"> Book your FREE class with age group</p>
+         <div class="container-2">
+            <div class="item">age3</div>
+            <div class="item">age4</div>
+            <div class="item">age5</div>
+            <div class="item">age6</div>
+            <div class="item">age7</div>
+            <div class="item">age8</div>
+         </div>
+         <button class="container-3">Book a free live class</button>
+         <div class="text1">
+            <p>₹0
+               for first class 100% Off</p>
+            <p>Booked a demo already? Join now</p>
+         </div>
+      </div>
+
+
+
+
+
+      <div class="icon3">
+         <img src="/images/super-kid.png" alt="icon3">
+      </div>
+   </div>
+
+   <p class="text3">Adaptive learning path + best teachers = Math mastery</p>
+   <p class="text4">The guaranteed formula to be a Math wizard</p>
+
+   <div class="square">
+      <div class="square1">age6</div>
+      <div class="square2">age7</div>
+      <div class="square3">age8</div>
+
+   </div>
+
+
+
+   کد استایلل اصل
+
+   .container{
+ display: flex;   
+ flex-wrap: wrap;
+ justify-content: space-between;
+}
+.container1{
+    padding-left:  60px;
+}
+.container1 img {
+    width: 186px;
+    height:68px;
+    object-fit: contain;
+}
+
+.container2 {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  align-items: flex-start;
+  width: 186px;
+  height: 68px;
+  margin: 0;
+  padding: 0 10px;
+  gap: 15px;
+  z-index: 1000;
+  box-sizing: border-box;
+  background: transparent;
+}
+
+.container2 > * {
+  height: 100%;
+  flex-shrink: 0;
+}
+
+.container2 img:first-child {
+  width: auto;
+  height: auto;
+  max-height: 68px; 
+  object-fit: contain;
+}
+
+
+.btn-with-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  height: 100%;
+  flex-grow: 1;
+
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+
+  background-color: #28a745;
+  border: 2px solid #1e7e34;
+  border-radius: 4px;
+
+  box-shadow:
+    inset 0 3px 5px rgba(255, 255, 255, 0.4),
+    0 4px 6px rgba(0, 0, 0, 0.3);
+
+  cursor: pointer;
+  transition: background-color 0.3s, box-shadow 0.3s;
+
+  padding: 0 12px;
+  box-sizing: border-box;
+}
+
+.btn-with-icon:hover {
+  background-color: #218838;
+  box-shadow:
+    inset 0 3px 7px rgba(255, 255, 255, 0.6),
+    0 6px 8px rgba(0, 0, 0, 0.4);
+}
+
+.icon {
+  width: 24px;   
+  height: 24px;  
+  object-fit: contain;
+}
+
+
+.icon2 {
+ position: absolute;
+ top: 206px;
+ left: 276px;  
+ width: 65px;
+ height: 47px;
+}
+
+.container3{
+ margin-top: 200px;
+ margin-left: 60px;
+ left: 200px;
+ font-size:xx-large;
+ font-weight: bold;
+ width: 600px;
+ height: 210px;
+}
+#text{
+ margin-left: 60px;
+
+} 
+
+
+.icon3  {
+  display: flex;
+  justify-content: flex-end;
+  align-items:center;
+  
+  object-fit: contain;
+}
+.icon3 img {
+  margin-right: 60px;
+  width: 450;
+  height: auto;
+}
+
+
+
+
+
+.container-1{
+ display: flex;
+ flex-wrap: wrap;
+ justify-content: space-between;
+}
+
+.item {
+      display: flex;
+      flex-wrap: wrap;
+      width: 131px;
+      height: 60px;
+      background: white;
+      border-radius: 12px;      
+      box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2); 
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      font-weight: bold;
+      color: #333;
+    }
+
+.container-2 {
+      display: flex;
+      flex-wrap: wrap;        
+      gap: 15px;               
+      padding: 20px;
+      margin-left: 40px;
+      width: 600px;
+      
+    }
+
+.container-3{
+  display: flex;
+  flex-wrap: wrap;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  height: 100%;
+  flex-grow: 1;
+  margin-left: 60px;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  width: 536px;
+  height: 66px;
+  background: linear-gradient(
+    93.93deg,
+    #FF7B3A 69.26%,
+    rgba(255, 123, 58, 0.59) 80.39%,
+    #FF7B3A 95.95%)
+}
+
+
+
+
+.text1 p{
+  text-align: center;
+}
+.text3{
+  font-weight: bold;
+  font-size: xx-large;
+  margin-top: 80px;
+  text-align: center;  
+}
+.text4{
+  text-align: center;
+}
+
+.square{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-content: center;
+  width: 332px;
+  height: 358px  
+}
+
+
+
+
+
+
+@media only screen and (max-width: 768px) {
+    .container-2 {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 20px;
+        margin-left: 40px;
+    }
+}
